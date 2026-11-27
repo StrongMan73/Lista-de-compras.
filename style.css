@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+    background-color: white;
+    min-height: 100%;
+}
+.container{
+    max-width: 500px;
+    width: 90%;
+    margin: auto;
+    padding: 25px;
+}
+.container i {
+    font-size: 40px;
+    color: #D99AF5;
+    display: block;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.container h1{
+    font-size: 28px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.container p {
+    font-size: 16px;
+    color: #777;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.formulario {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    align-items: end;
+    margin-top: 55px;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    font-size: 13px;
+    color: #777;
+    font-weight: 400;
+}
+.campo input {
+    padding: 13px;
+    font-size: 15px;
+    border-radius: 9px;
+}
+
+.formulario button {
+    background-color: #D99AF5;
+    width: 60px;
+    height: 46px;
+    flex-shrink: 0;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 20px;
+}
+.campo:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.campo:nth-child(2) {
+    width: 125px;
+    flex-shrink: 0;
+}
+.lista {
+    margin-top: 30px;
+}
+
+.lista h2 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.lista ul {
+    list-style: none;
+    padding: 0;
+}
+.lista ul {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.bolinha {
+    width: 35px;
+    height: 35px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: block;
+    flex-shrink: 0;
+}
+.lista li,
+.comprados li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+}
+.detalhes-produto {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nome-produto {
+    font-size: 18px;
+    color: #000;
+    font-weight: normal;
+}
+
+
+.quantidade-produto {
+    font-size: 15px;
+    color: #888;
+}
+.comprados {
+    margin-top: 100px;
+}
+
+.comprados h2 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.comprados ul {
+    list-style: none;
+    padding: 0;
+}
+
+.comprados li {
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.cabecalho img{
+    display: block;
+    margin: 0 auto 15px;
+}
+.campo select {
+    padding: 13px;
+    font-size: 15px;
+    border-radius: 9px;
+    border: 1px solid #ddd;
+    outline: none;
+    background-color: white;
+}
+.concluido .nome-produto,
+.concluido .quantidade-produto {
+    text-decoration: line-through;
+    color: #999;
+}
+.concluido .bolinha {
+    border: none;
+    color: green;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+.botao-excluir {
+    background: none;
+    border: none;
+    color: #e53935;
+    font-size: 28px;
+    cursor: pointer;
+    margin-left: auto;
+}
+.formulario-edicao {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+.formulario-edicao input,
+.formulario-edicao select {
+    height: 38px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0 8px;
+    font-size: 14px;
+    outline: none;
+    min-width: 0;
+}
+
+.formulario-edicao input:first-child {
+    flex: 2;
+    width: 0;
+}
+
+.formulario-edicao input:nth-child(2) {
+    flex: 1;
+    width: 0;
+}
+
+.formulario-edicao select {
+    flex: 1;
+}
+.botao-guardar {
+    height: 38px;
+    padding: 0 14px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 9px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.botao-guardar:hover {
+    background-color: #218838;
+}
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+        padding: 20px 10px;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+
+    .container p {
+        font-size: 14px;
+    }
+
+    .formulario {
+        gap: 6px;
+    }
+
+    .campo input,
+    .campo select {
+        padding: 11px 8px;
+        font-size: 14px;
+    }
+
+    .campo:nth-child(2) {
+        width: 100px;
+    }
+
+    .formulario button {
+        width: 45px;
+        height: 42px;
+    }    .lista li,
+    .comprados li {
+        gap: 8px;
+        padding: 12px 0;
+    }
+
+    .bolinha {
+        width: 29px;
+        height: 29px;
+    }
+
+    .nome-produto {
+        font-size: 16px;
+    }
+
+    .quantidade-produto {
+        font-size: 13px;
+    }
+
+    .botao-excluir {
+        font-size: 23px;
+    }
+
+}
